@@ -330,3 +330,8 @@ Check Apache logs for errors:
 
 sudo tail -f /var/log/apache2/error.log
 
+## Screenshots
+
+![Login Page](screenshots/login-page.png)
+![EC2](screenshots/EC2.png)
+![RDS](screenshots/database.png)
